@@ -1,0 +1,9 @@
+Comparison,Zone,Low,High
+fentanyl_only,Incidental/Therapeutic,-inf,2.62
+fentanyl_only,Equivocal,3.1345679012345675,6.7938271604938265
+fentanyl_only,PDZ,10.148148148148147,12.282716049382715
+fentanyl_only,Overdose,20.12,inf
+polysubstance,Incidental/Therapeutic,-inf,1.8
+polysubstance,Equivocal,2.506172839506173,10.790123456790123
+polysubstance,PDZ,10.790123456790123,13.049382716049383
+polysubstance,Overdose,20.12,inf

@@ -1,0 +1,126 @@
+{
+  "outlier_thresholds": {
+    "incidental": {
+      "q1": 2.2,
+      "q3": 11.8,
+      "iqr": 9.600000000000001,
+      "upper": 26.200000000000003
+    },
+    "fentanyl_only": {
+      "q1": 5.5,
+      "q3": 13.65,
+      "iqr": 8.15,
+      "upper": 25.875
+    },
+    "polysubstance": {
+      "q1": 4.1,
+      "q3": 15.1,
+      "iqr": 11.0,
+      "upper": 31.6
+    }
+  },
+  "descriptive_statistics_filtered": [
+    {
+      "Group": "Incidental/Therapeutic",
+      "N": 179,
+      "Mean": 6.2642,
+      "Median": 4.3,
+      "Min": 1.0,
+      "Max": 25.7,
+      "SD": 5.7294,
+      "SEM": 0.4282
+    },
+    {
+      "Group": "Fentanyl-only",
+      "N": 163,
+      "Mean": 9.3613,
+      "Median": 7.8,
+      "Min": 1.1,
+      "Max": 25.3,
+      "SD": 5.5167,
+      "SEM": 0.4321
+    },
+    {
+      "Group": "Polysubstance",
+      "N": 942,
+      "Mean": 9.4063,
+      "Median": 7.1,
+      "Min": 1.0,
+      "Max": 31.5,
+      "SD": 6.9964,
+      "SEM": 0.228
+    }
+  ],
+  "zones": [
+    {
+      "Comparison": "fentanyl_only",
+      "Zone": "Incidental/Therapeutic",
+      "Low": -Infinity,
+      "High": 2.62
+    },
+    {
+      "Comparison": "fentanyl_only",
+      "Zone": "Equivocal",
+      "Low": 3.1346,
+      "High": 6.7938
+    },
+    {
+      "Comparison": "fentanyl_only",
+      "Zone": "PDZ",
+      "Low": 10.1481,
+      "High": 12.2827
+    },
+    {
+      "Comparison": "fentanyl_only",
+      "Zone": "Overdose",
+      "Low": 20.12,
+      "High": Infinity
+    },
+    {
+      "Comparison": "polysubstance",
+      "Zone": "Incidental/Therapeutic",
+      "Low": -Infinity,
+      "High": 1.8
+    },
+    {
+      "Comparison": "polysubstance",
+      "Zone": "Equivocal",
+      "Low": 2.5062,
+      "High": 10.7901
+    },
+    {
+      "Comparison": "polysubstance",
+      "Zone": "PDZ",
+      "Low": 10.7901,
+      "High": 13.0494
+    },
+    {
+      "Comparison": "polysubstance",
+      "Zone": "Overdose",
+      "Low": 20.12,
+      "High": Infinity
+    }
+  ],
+  "auc_summary": [
+    {
+      "Model": "Model 1 - Concentration only",
+      "AUC": 0.668,
+      "N": 1284
+    },
+    {
+      "Model": "Model 2 - Concentration + demographics",
+      "AUC": 0.7422,
+      "N": 1284
+    },
+    {
+      "Model": "Model 3 - Concentration + drugs",
+      "AUC": 0.9415,
+      "N": 1284
+    },
+    {
+      "Model": "Model 4 - Full model",
+      "AUC": 0.9653,
+      "N": 1284
+    }
+  ]
+}

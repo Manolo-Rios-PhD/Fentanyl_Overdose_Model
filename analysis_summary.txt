@@ -1,0 +1,2 @@
+fentanyl_only: {'incidental_anchor': 2.62, 'equivocal_low': 3.1345679012345675, 'equivocal_high': 6.7938271604938265, 'pdz_low': 10.148148148148147, 'pdz_high': 12.282716049382715, 'overdose_anchor': 20.12}, Mann-Whitney U=8687.50, p=1.03608e-10
+polysubstance: {'incidental_anchor': 1.8, 'equivocal_low': 2.506172839506173, 'equivocal_high': 10.790123456790123, 'pdz_low': 10.790123456790123, 'pdz_high': 13.049382716049383, 'overdose_anchor': 20.12}, Mann-Whitney U=56988.50, p=5.95405e-12

@@ -1,0 +1,5 @@
+Model,AUC,N
+Model 1 - Concentration only,0.6679592507394019,1284
+Model 2 - Concentration + demographics,0.7421825627543668,1284
+Model 3 - Concentration + drugs,0.9414621198715842,1284
+Model 4 - Full model,0.9653125710963371,1284
